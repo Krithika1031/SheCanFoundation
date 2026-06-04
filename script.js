@@ -11,7 +11,6 @@ let charIndex = 0;
 
 const typingText =
 document.getElementById("typing-text");
-document.getElementById("typing-text").textContent = "Empowering Women";
 
 function type(){
 
